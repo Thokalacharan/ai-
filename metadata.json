@@ -1,0 +1,6 @@
+{
+  "name": "AI App Compiler Builder",
+  "description": "An interactive, multi-stage compiler that transforms natural language software specifications into structured JSON architectures, database schemas, validations, and runnable mock dashboards utilizing Google Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
